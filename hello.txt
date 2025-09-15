@@ -1,0 +1,12 @@
+Hello, Git and GitHub!
+
+This is my first project practicing Git and GitHub workflow.
+- Created a local repository
+- Added a file called hello.txt
+- Committed changes locally
+- Pushed the repository to GitHub
+
+This project helps me understand:
+- How to initialize a repository
+- How to add and commit files
+- How to push local changes to a remote repository
